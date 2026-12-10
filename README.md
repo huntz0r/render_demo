@@ -1,2 +1,2 @@
-# heroku_demo
-Repo for Heroku exercises
+# render_demo
+Repo for Render deployment example
